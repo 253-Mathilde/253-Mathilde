@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-[![253-Mathilde GitHub stats](https://github-stats-extended.vercel.app/api?username=253-Mathilde)](https://github.com/stats-organization/github-stats-extended)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=253-Mathilde&layout=donut&hide_title=true&hide_values=true&disable_animations=true&theme=solarized-light)](https://github-stats-extended.vercel.app/api/top-langs?username=253-Mathilde&layout=donut&hide_title=true&hide_values=true&disable_animations=true&theme=solarized-light)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=253-Mathilde&hide_rank=true&hide_title=true&show_icons=true&include_all_commits=true&theme=solarized-light)](https://github-stats-extended.vercel.app/api?username=253-Mathilde&hide_rank=true&hide_title=true&show_icons=true&include_all_commits=true&theme=solarized-light)
 
 
 Check out my portfolio <a href="https://253mathilde.dev/"> here </a>!
