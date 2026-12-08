@@ -1,6 +1,7 @@
-
-
-
+<p align="center">
+  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Ballet&size=80&pause=1000&delay=4&color=F74CD1&width=1000&height=150&center=true&lines=++++Welcome+to+my+Github)](https://git.io/typing-svg)
+</p>
 
 
 <p align="center">
@@ -8,6 +9,17 @@
 </p>
 
 
+
+
+
+
+
+
+
+
+
+
+[![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai) 
 
 
 
