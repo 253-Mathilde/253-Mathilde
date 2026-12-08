@@ -4,6 +4,7 @@
 </p>
 
 
+
 <p align="center">
   <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 </p>
@@ -19,50 +20,9 @@
 
 
 
-[![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai) 
+[![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)  ![Static Badge](https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F_typed_with-readme--typing--svg-F74CD1)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Hi there 👋
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=253-Mathilde&layout=donut&hide_title=true&hide_values=true&disable_animations=true&theme=solarized-light)](https://github-stats-extended.vercel.app/api/top-langs?username=253-Mathilde&layout=donut&hide_title=true&hide_values=true&disable_animations=true&theme=solarized-light)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=253-Mathilde&hide_rank=true&hide_title=true&show_icons=true&include_all_commits=true&theme=solarized-light)](https://github-stats-extended.vercel.app/api?username=253-Mathilde&hide_rank=true&hide_title=true&show_icons=true&include_all_commits=true&theme=solarized-light)
 
 
 Check out my portfolio <a href="https://253mathilde.dev/"> here </a>!
