@@ -23,6 +23,8 @@
 [![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)  ![Static Badge](https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F_typed_with-readme--typing--svg-F74CD1)
 
 
+![My GitHub farm](https://raw.githubusercontent.com/your-username/your-username/output/farm.svg)
+
 
 
 Check out my portfolio <a href="https://253mathilde.dev/"> here </a>!
