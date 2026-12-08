@@ -4,21 +4,14 @@
 </p>
 
 
-
 <p align="center">
   <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai" />
 </p>
 
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Google+Sans+Code&duration=495&pause=100&color=FF51E5&background=FFF0E000&center=true&multiline=true&repeat=false&width=890&height=600&lines=Hey+there!;I+love+to+code+%28mostly+web+dev+but+maybe+some+other+stuff+in+the+future%29.;You+may+even+find+some+hardware+stuff+%28just+a+little%29.;I+love+fun+developing+and+stuff+that+is+practical+;and+also+looks+a+little+fun.;If+you+want+to+work+together%3A+write+me!!!;*please+notice+that+any+level+of+experience+is+okay%2C;I+am+new+myself+but+completely+vibe+coding+is+a+GIANT+NO.;Have+fun+with+my+code+and+thanks+for+passing+by+%E2%9C%BF+!)](https://git.io/typing-svg)
+
 ![My GitHub farm](https://raw.githubusercontent.com/253-Mathilde/253-Mathilde/output/farm.svg)
-
-
-
-
-
-
-
-
 
 
 [![grown with git-bonsai](https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f)](https://github.com/egorthinks/git-bonsai)  ![Static Badge](https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F_typed_with-readme--typing--svg-F74CD1) ![Static Badge](https://img.shields.io/badge/sowed-GitFarm-green?logo=github&link=https%3A%2F%2Fgithub.com%2FFelipeBeltranING%2Fgitfarm%3Ftab%3Dreadme-ov-file)
