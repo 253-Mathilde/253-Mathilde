@@ -4,7 +4,7 @@
 </p>
 
 
- <p align="center"> Check out my portfolio <a href="https://253mathilde.dev/"> here </a>! </p>
+ <p align="center"> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=20&pause=1000&color=5CF715&repeat=false&width=880&height=80&lines=%E2%98%86+Check+out+my+portfolio+by+clicking+here++%E2%98%86" alt="Typing SVG" /></a> </p>
   
   <p align="center">
   <img src="output/bonsai-growth.gif" width="384"  alt="my git-bonsai" />
